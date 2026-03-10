@@ -24,7 +24,7 @@ app = FastAPI(title="Groww Review Analyser", version="1.0.0")
 
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=["*"],
+    allow_origins=["https://preeminent-taffy-4b6aa9.netlify.app", "*"],
     allow_methods=["*"],
     allow_headers=["*"],
 )
