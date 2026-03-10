@@ -1,0 +1,70 @@
+date,rating,title,review_text,source
+2026-01-05,1,KYC stuck for weeks,"Completed all steps but verification is pending for 3 weeks. No status update. Cannot invest.",play_store
+2026-01-06,2,Document upload fails,"Every time I upload my PAN card it says invalid file. Tried JPG and PDF both. Stuck at step 2.",app_store
+2026-01-07,1,Re-KYC loop nightmare,"App asked me to redo KYC after 2 years. Uploaded documents 4 times. Still says under review.",play_store
+2026-01-08,3,Slow onboarding process,"KYC took 5 days to verify. Other apps do it in minutes. Process is outdated.",app_store
+2026-01-09,1,Cannot complete verification,"Aadhaar OTP step keeps failing. Restarted app 10 times. Cannot open account.",play_store
+2026-01-10,2,KYC rejected without reason,"My KYC was rejected with no explanation. Support just says resubmit. Very frustrating.",app_store
+2026-01-11,1,Stuck at face scan step,"Face verification step crashes every time. Cannot proceed. Tried on two different phones.",play_store
+2026-01-12,2,Bank account not linking,"Tried linking my savings account 5 times. It keeps saying verification failed. UPI works fine elsewhere.",app_store
+2026-01-13,1,Withdrawal pending for 8 days,"Requested withdrawal 8 days ago. Money not in account. No update from support.",play_store
+2026-01-14,1,UPI payment failed but money deducted,"Added funds via UPI. Money deducted from bank but not credited in Groww. Opened ticket 5 days ago.",app_store
+2026-01-15,2,Cannot link second bank,"Primary bank linked but want to add a second. Option greyed out. No explanation.",play_store
+2026-01-16,1,Withdrawal rejected with no reason,"Withdrawal request rejected after 3 days. Reason: not provided. Balance is in wallet.",app_store
+2026-01-17,2,IMPS transfer failing,"Every IMPS attempt fails at the last step. NEFT works but takes longer. Bug in IMPS flow.",play_store
+2026-01-18,1,SIP payment deducted but not invested,"SIP deduction happened but units not allocated. Contacted support. No resolution after 6 days.",app_store
+2026-01-19,3,UPI sometimes slow,"UPI payments work but occasionally take 2-3 minutes. Not always reliable for quick top-ups.",play_store
+2026-01-20,2,Fund comparison is missing,"Cannot compare two mutual funds side by side. Have to switch between screens manually. Basic feature missing.",app_store
+2026-01-21,3,SIP setup confusing,"Setting up first SIP took me 20 minutes. Too many screens. Should be simpler for new investors.",play_store
+2026-01-22,1,Cannot download statement,"Need capital gains statement for taxes. Download button does nothing. Tried for 3 days.",app_store
+2026-01-23,2,Fund categories unclear,"Not clear which funds are equity vs debt vs hybrid for beginners. Filters not helpful.",play_store
+2026-01-24,1,SIP date cannot be changed,"Set wrong SIP date during setup. No option to edit. Have to cancel and restart entire process.",app_store
+2026-01-25,3,Portfolio view laggy,"Portfolio summary takes 5-6 seconds to load each time. Small amounts but still annoying.",play_store
+2026-01-26,2,Returns calculation confusing,"XIRR shown but no explanation. New investors don't know if 12% is good or bad. Add benchmarks.",app_store
+2026-01-27,1,App crashes on launch,"App crashes immediately after splash screen on Android 13. Uninstalled and reinstalled twice.",play_store
+2026-01-28,1,Black screen on login,"After entering PIN, get black screen for 30 seconds. Sometimes logs in, sometimes times out.",app_store
+2026-01-29,2,App very slow on 4G,"Loading portfolio on 4G takes 10-15 seconds. Other financial apps are faster.",play_store
+2026-01-30,1,Login OTP not arriving,"Login OTP takes 5+ minutes or never arrives. Cannot access my funds. Very stressful.",app_store
+2026-01-31,2,Charts not loading,"Price charts on fund detail page show blank. Only see fund name and returns. Charts broken.",play_store
+2026-02-01,1,Frequent session timeouts,"App logs me out every 10 minutes even while actively using it. Have to enter PIN again and again.",app_store
+2026-02-02,1,Crash during SIP payment,"App crashed mid-payment during SIP deduction. Not sure if SIP went through. Very concerning.",play_store
+2026-02-03,1,No response to support ticket,"Raised ticket 12 days ago about KYC issue. Zero response. Not even an acknowledgment email.",app_store
+2026-02-04,1,Chatbot useless,"Support chatbot only loops through FAQ options. Cannot reach a human. Waste of time.",play_store
+2026-02-05,2,Ticket closed without resolution,"My ticket about failed payment was closed as resolved. Issue was not fixed. Had to reopen.",app_store
+2026-02-06,1,Support takes 2 weeks to reply,"Waited 14 days for a reply. By the time they responded the issue had auto-resolved. Unacceptable SLA.",play_store
+2026-02-07,2,No phone support option,"Cannot speak to anyone. Only email and chatbot. Email takes forever. Competitors have call support.",app_store
+2026-02-08,1,KYC verification still pending,"Applied 3 weeks ago. Still says under review. No timeline given. Money is stuck.",play_store
+2026-02-09,2,Document resubmission loop,"Support asked to resubmit docs. Resubmitted. Same message again. Already done this 3 times.",app_store
+2026-02-10,1,UPI mandate setup failing,"Cannot set up auto-pay UPI mandate for SIP. Keeps failing at bank authorization step.",play_store
+2026-02-11,1,Bank verification OTP issue,"Bank verification OTP not received on linked mobile. Spent 2 hours trying. Cannot add bank.",app_store
+2026-02-12,2,Withdrawal takes too long,"Takes 3-4 working days for withdrawal. SEBI allows T+1. Why is Groww still on old timelines?",play_store
+2026-02-13,1,App freezes on fund purchase,"Tapped buy on a fund and app froze. Had to force close. Don't know if order was placed.",app_store
+2026-02-14,3,Decent app but needs polish,"Works okay for basic investing but UI feels dated. Competitors have better dashboards.",play_store
+2026-02-15,2,Cannot find NFO listings,"New fund offers not easily discoverable. Have to search by exact name. Needs a dedicated NFO tab.",app_store
+2026-02-16,1,App crashes on Android 14,"Since Android 14 update app crashes randomly. Especially when switching between tabs.",play_store
+2026-02-17,1,SIP skipped without notice,"SIP was skipped last month. No notification sent. Found out only when checking portfolio.",app_store
+2026-02-18,4,Good for beginners,"Simple interface for starting SIPs. Helped me start investing. Could use more educational content.",play_store
+2026-02-19,1,Support bot cannot understand queries,"Typed my issue clearly but bot kept asking unrelated questions. Never got to a human agent.",app_store
+2026-02-20,2,No live chat option,"Email support is too slow. At least add a live chat. Basic feature missing in 2025.",play_store
+2026-02-21,1,Invested but units not showing,"Bought a lump sum fund 4 days ago. Units not reflecting in portfolio. Support not responding.",app_store
+2026-02-22,2,Slow load after app update,"After latest update app takes 12 seconds to open. Was faster before. Rollback needed.",play_store
+2026-02-23,1,Cannot pause SIP,"Wanted to pause SIP for 2 months. No pause option. Only cancel. Lost my investment history.",app_store
+2026-02-24,3,Fund search works well,"Search is fast and accurate. But wish results showed more fund details upfront before clicking.",play_store
+2026-02-25,1,KYC video call failed,"Scheduled video KYC. Agent joined but app crashed. Had to reschedule. Now waiting again.",app_store
+2026-02-26,2,Address proof rejected twice,"Address proof document rejected twice without clear reason. Using same format as before.",play_store
+2026-02-27,1,Payment gateway error,"Getting payment gateway error on every UPI app I try. Paytm, GPay, PhonePe all failing.",app_store
+2026-02-28,1,App not opening on iPhone 15,"App just shows Groww logo and closes. Reinstalled 3 times. iOS 17 issue not fixed.",play_store
+2026-03-01,2,Returns not updating,"Returns percentage not refreshing even after market closes. Shows yesterday's data most of the time.",app_store
+2026-03-02,1,Support team closed my ticket again,"Second time support closed ticket without fixing issue. No explanation. Extremely frustrated.",play_store
+2026-03-03,2,Fund purchase confirmation late,"Fund purchase confirmation email arrives next day. Should be instant. Causes anxiety.",app_store
+2026-03-04,1,Login fails after password reset,"Reset password successfully but app won't let me log in with new password. Stuck.",play_store
+2026-03-05,1,KYC approved but account locked,"KYC shows approved but account still locked. Cannot invest. 10-day old issue.",app_store
+2026-03-05,3,Okay for SIPs not for trading,"Good for mutual funds. Stocks section needs improvement. Execution speed too slow for trading.",play_store
+2026-03-06,1,Cannot switch between funds,"Wanted to switch from one fund to another. Switch option loading forever. Had to give up.",app_store
+2026-03-06,2,No goal-based investing,"Missing goal tracking features. Other apps let you set goals and auto-suggest portfolios.",play_store
+2026-03-07,1,Support promised callback never came,"Agent said will call back in 24 hours. 5 days later, nothing. Escalation has no effect.",app_store
+2026-03-07,1,Duplicate SIP deduction,"SIP deducted twice this month. Support acknowledged but refund pending for 8 days.",play_store
+2026-03-08,2,Fingerprint login broken,"Fingerprint authentication stopped working after app update. Have to use PIN every time now.",app_store
+2026-03-08,4,Clean UI overall,"App is clean and responsive most of the time. Just wish customer support was quicker.",play_store
+2026-03-09,1,Account inaccessible since update,"Cannot log in since last app update 3 days ago. OTP not working. Funds inaccessible.",app_store
+2026-03-09,2,Better fund info needed,"Fund details page lacks historical data and peer comparison. Need more depth for research.",play_store

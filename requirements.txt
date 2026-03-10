@@ -1,0 +1,6 @@
+anthropic
+fastapi
+uvicorn
+pandas
+python-dotenv
+python-multipart
